@@ -27,6 +27,4 @@ Implemented 2 Rest Services to fetch Address from Latitude&Longitude and Latitud
 
 ![](https://github.com/sindhumudireddy16/Lab-assignment-9/blob/master/Documentation/JSONScreen3.jpg)
 
-
-
-
+![](https://github.com/sindhumudireddy16/Lab-assignment-9/blob/master/Documentation/JavaLat-Addr.jpg)
